@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background"></div>
+
+    <div class="container">
+        <div class="glass-card">
+            <div class="card-header">
+                <div class="date-badge">
+                    <span class="day">{{ data_atual.split('/')[0] }}</span>
+                    <span class="month-year">{{ data_atual.split('/')[1] }}/{{ data_atual.split('/')[2] }}</span>
+                </div>
+                <h1 class="main-title">FELIZ ANIVERSÁRIO!!!</h1>
+            </div>
+
+            <div class="card-content">
+                <div class="recipient-section">
+                    <h2 class="recipient-name">{{ destinatario }}</h2>
+                    <div class="divider"></div>
+                </div>
+
+                <div class="message-content">
+                    <p class="greeting">Querida {{ destinatario.split(' ')[0] }},</p>
+
+                    <div class="message-text">
+                        <p>feliz aniversário (ainda que um pouquinho atrasado).</p>
+
+                        <p>Eu te admiro profundamente — desde o coração enorme, passando pela forma como pensa, até a
+                            maneira como age.</p>
+
+                        <p>Nunca se esqueça da pessoa magnífica que você é.</p>
+
+                        <div class="quote">
+                            <p>"Nada é mais encantador do que uma mulher que não apenas é inteligente, mas usa sua
+                                inteligência para iluminar o mundo."</p>
+                        </div>
+
+                        <p>Saiba que estarei sempre torcendo por você.</p>
+                    </div>
+                </div>
+
+                <div class="signature-section">
+                    <div class="signature-line"></div>
+                    <p class="signature">{{ remetente }}</p>
+                    <p class="signature-date">{{ ano_atual }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
